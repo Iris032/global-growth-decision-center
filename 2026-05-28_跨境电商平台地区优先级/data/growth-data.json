@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:42:30.606Z",
+  "generatedAt": "2026-12-01T16:15:46.883Z",
   "targetYear": 2026,
-  "targetMonth": 11,
+  "targetMonth": 12,
   "dataMode": "public-online-refresh",
   "configOptions": {
     "audiences": [
@@ -657,107 +657,19 @@
   ],
   "calendar": {
     "year": 2026,
-    "month": 11,
-    "label": "November 2026 Calendar",
+    "month": 12,
+    "label": "December 2026 Calendar",
     "events": [
       {
-        "id": "holiday-de-2026-11-01-all-saints-day",
-        "date": "2026-11-01",
-        "day": 1,
-        "cls": "festival",
-        "code": "DE",
-        "region": "德国",
-        "title": "Allerheiligen",
-        "type": "公开节假日",
-        "description": "德国公开节假日：All Saints' Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "Amazon Germany",
-          "OTTO",
-          "eBay"
-        ],
-        "associatedAudiences": [
-          "品牌货 / 精品 / 高客单卖家",
-          "平台服务商 / 代运营"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-fr-2026-11-01-all-saints-day",
-        "date": "2026-11-01",
-        "day": 1,
-        "cls": "festival",
-        "code": "FR",
-        "region": "法国",
-        "title": "Toussaint",
-        "type": "公开节假日",
-        "description": "法国公开节假日：All Saints' Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-pl-2026-11-01-all-saints-day",
-        "date": "2026-11-01",
-        "day": 1,
+        "id": "holiday-pl-2026-12-24-christmas-eve",
+        "date": "2026-12-24",
+        "day": 24,
         "cls": "festival",
         "code": "PL",
         "region": "波兰",
-        "title": "Wszystkich Świętych",
+        "title": "Wigilia Bożego Narodzenia",
         "type": "公开节假日",
-        "description": "波兰公开节假日：All Saints' Day。",
+        "description": "波兰公开节假日：Christmas Eve。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -792,231 +704,15 @@
         "reviewRequired": false
       },
       {
-        "id": "holiday-br-2026-11-02-all-souls-day",
-        "date": "2026-11-02",
-        "day": 2,
-        "cls": "festival",
-        "code": "BR",
-        "region": "巴西",
-        "title": "Dia de Finados",
-        "type": "公开节假日",
-        "description": "巴西公开节假日：All Souls' Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-au-2026-11-03-melbourne-cup",
-        "date": "2026-11-03",
-        "day": 3,
-        "cls": "festival",
-        "code": "AU",
-        "region": "澳大利亚",
-        "title": "Melbourne Cup",
-        "type": "公开节假日",
-        "description": "澳大利亚公开节假日：Melbourne Cup。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-jp-2026-11-03-culture-day",
-        "date": "2026-11-03",
-        "day": 3,
-        "cls": "festival",
-        "code": "JP",
-        "region": "日本",
-        "title": "文化の日",
-        "type": "公开节假日",
-        "description": "日本公开节假日：Culture Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "Amazon Japan",
-          "Rakuten"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-fr-2026-11-11-armistice-day",
-        "date": "2026-11-11",
-        "day": 11,
-        "cls": "festival",
-        "code": "FR",
-        "region": "法国",
-        "title": "Armistice 1918",
-        "type": "公开节假日",
-        "description": "法国公开节假日：Armistice Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-ca-2026-11-11-armistice-day",
-        "date": "2026-11-11",
-        "day": 11,
-        "cls": "festival",
-        "code": "CA",
-        "region": "加拿大",
-        "title": "Armistice Day",
-        "type": "公开节假日",
-        "description": "加拿大公开节假日：Armistice Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-pl-2026-11-11-independence-day",
-        "date": "2026-11-11",
-        "day": 11,
+        "id": "holiday-pl-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
         "cls": "festival",
         "code": "PL",
         "region": "波兰",
-        "title": "Narodowe Święto Niepodległości",
+        "title": "Boże Narodzenie",
         "type": "公开节假日",
-        "description": "波兰公开节假日：Independence Day。",
+        "description": "波兰公开节假日：Christmas Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1051,58 +747,15 @@
         "reviewRequired": false
       },
       {
-        "id": "holiday-ca-2026-11-11-remembrance-day",
-        "date": "2026-11-11",
-        "day": 11,
-        "cls": "festival",
-        "code": "CA",
-        "region": "加拿大",
-        "title": "Remembrance Day",
-        "type": "公开节假日",
-        "description": "加拿大公开节假日：Remembrance Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-us-2026-11-11-veterans-day",
-        "date": "2026-11-11",
-        "day": 11,
+        "id": "holiday-us-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
         "cls": "festival",
         "code": "US",
         "region": "美国",
-        "title": "Veterans Day",
+        "title": "Christmas Day",
         "type": "公开节假日",
-        "description": "美国公开节假日：Veterans Day。",
+        "description": "美国公开节假日：Christmas Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1137,276 +790,536 @@
         "reviewRequired": false
       },
       {
-        "id": "holiday-br-2026-11-15-republic-proclamation-day",
-        "date": "2026-11-15",
-        "day": 15,
-        "cls": "festival",
-        "code": "BR",
-        "region": "巴西",
-        "title": "Proclamação da República",
-        "type": "公开节假日",
-        "description": "巴西公开节假日：Republic Proclamation Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-mx-2026-11-16-revolution-day",
-        "date": "2026-11-16",
-        "day": 16,
-        "cls": "festival",
-        "code": "MX",
-        "region": "墨西哥",
-        "title": "Día de la Revolución",
-        "type": "公开节假日",
-        "description": "墨西哥公开节假日：Revolution Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-de-2026-11-18-repentance-and-prayer-day",
-        "date": "2026-11-18",
-        "day": 18,
-        "cls": "festival",
-        "code": "DE",
-        "region": "德国",
-        "title": "Buß- und Bettag",
-        "type": "公开节假日",
-        "description": "德国公开节假日：Repentance and Prayer Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "Amazon Germany",
-          "OTTO",
-          "eBay"
-        ],
-        "associatedAudiences": [
-          "品牌货 / 精品 / 高客单卖家",
-          "平台服务商 / 代运营"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-br-2026-11-20-black-awareness-day",
-        "date": "2026-11-20",
-        "day": 20,
-        "cls": "festival",
-        "code": "BR",
-        "region": "巴西",
-        "title": "Dia da Consciência Negra",
-        "type": "公开节假日",
-        "description": "巴西公开节假日：Black Awareness Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-jp-2026-11-23-labour-thanksgiving-day",
-        "date": "2026-11-23",
-        "day": 23,
-        "cls": "festival",
-        "code": "JP",
-        "region": "日本",
-        "title": "勤労感謝の日",
-        "type": "公开节假日",
-        "description": "日本公开节假日：Labour Thanksgiving Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "Amazon Japan",
-          "Rakuten"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-us-2026-11-26-thanksgiving-day",
-        "date": "2026-11-26",
-        "day": 26,
-        "cls": "festival",
-        "code": "US",
-        "region": "美国",
-        "title": "Thanksgiving Day",
-        "type": "公开节假日",
-        "description": "美国公开节假日：Thanksgiving Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-gb-2026-11-30-saint-andrew-s-day",
-        "date": "2026-11-30",
-        "day": 30,
+        "id": "holiday-gb-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
         "cls": "festival",
         "code": "GB",
         "region": "英国",
-        "title": "Saint Andrew's Day",
+        "title": "Christmas Day",
         "type": "公开节假日",
-        "description": "英国公开节假日：Saint Andrew's Day。",
+        "description": "英国公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-ca-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "CA",
+        "region": "加拿大",
+        "title": "Christmas Day",
+        "type": "公开节假日",
+        "description": "加拿大公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-au-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "AU",
+        "region": "澳大利亚",
+        "title": "Christmas Day",
+        "type": "公开节假日",
+        "description": "澳大利亚公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-de-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "DE",
+        "region": "德国",
+        "title": "Erster Weihnachtstag",
+        "type": "公开节假日",
+        "description": "德国公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "Amazon Germany",
+          "OTTO",
+          "eBay"
+        ],
+        "associatedAudiences": [
+          "品牌货 / 精品 / 高客单卖家",
+          "平台服务商 / 代运营"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-br-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "BR",
+        "region": "巴西",
+        "title": "Natal",
+        "type": "公开节假日",
+        "description": "巴西公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-mx-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "MX",
+        "region": "墨西哥",
+        "title": "Navidad",
+        "type": "公开节假日",
+        "description": "墨西哥公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-fr-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "FR",
+        "region": "法国",
+        "title": "Noël",
+        "type": "公开节假日",
+        "description": "法国公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-kr-2026-12-25-christmas-day",
+        "date": "2026-12-25",
+        "day": 25,
+        "cls": "festival",
+        "code": "KR",
+        "region": "韩国",
+        "title": "크리스마스",
+        "type": "公开节假日",
+        "description": "韩国公开节假日：Christmas Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "Coupang",
+          "Naver"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-ca-2026-12-26-st-stephen-s-day",
+        "date": "2026-12-26",
+        "day": 26,
+        "cls": "festival",
+        "code": "CA",
+        "region": "加拿大",
+        "title": "Boxing Day",
+        "type": "公开节假日",
+        "description": "加拿大公开节假日：St. Stephen's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-pl-2026-12-26-st-stephen-s-day",
+        "date": "2026-12-26",
+        "day": 26,
+        "cls": "festival",
+        "code": "PL",
+        "region": "波兰",
+        "title": "Drugi Dzień Bożego Narodzenia",
+        "type": "公开节假日",
+        "description": "波兰公开节假日：St. Stephen's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-de-2026-12-26-st-stephen-s-day",
+        "date": "2026-12-26",
+        "day": 26,
+        "cls": "festival",
+        "code": "DE",
+        "region": "德国",
+        "title": "Zweiter Weihnachtstag",
+        "type": "公开节假日",
+        "description": "德国公开节假日：St. Stephen's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "Amazon Germany",
+          "OTTO",
+          "eBay"
+        ],
+        "associatedAudiences": [
+          "品牌货 / 精品 / 高客单卖家",
+          "平台服务商 / 代运营"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-gb-2026-12-28-st-stephen-s-day",
+        "date": "2026-12-28",
+        "day": 28,
+        "cls": "festival",
+        "code": "GB",
+        "region": "英国",
+        "title": "Boxing Day",
+        "type": "公开节假日",
+        "description": "英国公开节假日：St. Stephen's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-au-2026-12-28-st-stephen-s-day",
+        "date": "2026-12-28",
+        "day": 28,
+        "cls": "festival",
+        "code": "AU",
+        "region": "澳大利亚",
+        "title": "Boxing Day",
+        "type": "公开节假日",
+        "description": "澳大利亚公开节假日：St. Stephen's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1844,7 +1757,7 @@
     {
       "id": "topic-prime-day-readiness",
       "title": "Prime Day 前客服和退货预案清单",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "AMZ",
       "platform": "Amazon",
       "audience": "Amazon 卖家",
@@ -1863,7 +1776,7 @@
     {
       "id": "topic-sea-short-video",
       "title": "东南亚夏季轻小件短视频卖点脚本",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "SEA",
       "platform": "Shopee / TikTok Shop",
       "audience": "Shopee / TikTok Shop 内容电商卖家",
@@ -1882,7 +1795,7 @@
     {
       "id": "topic-eu-compliance",
       "title": "德国月末促销前 VAT/EPR 合规提醒",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "DE",
       "platform": "Amazon Germany / OTTO",
       "audience": "品牌出海团队",
@@ -1901,7 +1814,7 @@
     {
       "id": "topic-jp-localization",
       "title": "日本品质型商品评价管理内容包",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "JP",
       "platform": "Amazon Japan / Rakuten",
       "audience": "品牌出海团队",
@@ -1920,7 +1833,7 @@
     {
       "id": "topic-br-logistics",
       "title": "巴西 Mercado Livre 本地仓和清关内容",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "BR",
       "platform": "Mercado Livre",
       "audience": "物流 / 海外仓 / 支付服务商",
@@ -1939,7 +1852,7 @@
     {
       "id": "topic-gcc-premium",
       "title": "中东/GCC 高客单消费品本地化表达",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "GCC",
       "platform": "Amazon.ae / Noon",
       "audience": "品牌货 / 精品 / 高客单卖家",
@@ -1958,7 +1871,7 @@
     {
       "id": "topic-platform-service",
       "title": "平台服务商多平台运营能力案例",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "GLOBAL",
       "platform": "多平台",
       "audience": "平台服务商 / 代运营",
@@ -1977,7 +1890,7 @@
     {
       "id": "topic-fashion-summer",
       "title": "全球夏季服装趋势社媒内容矩阵",
-      "month": "2026-11",
+      "month": "2026-12",
       "region": "GLOBAL",
       "platform": "Instagram / TikTok",
       "audience": "服装卖家",
@@ -2006,7 +1919,7 @@
       "updateFrequency": "weekly",
       "status": "ready",
       "note": "第一版用于公开节假日自动更新；可在后续补充 Google Calendar 公开日历。",
-      "lastCheckedAt": "2026-11-30T08:42:30.606Z"
+      "lastCheckedAt": "2026-12-01T16:15:46.883Z"
     },
     {
       "id": "src-world-bank",
@@ -2019,7 +1932,7 @@
       "updateFrequency": "monthly",
       "status": "ready",
       "note": "用于人口、GDP、互联网使用率等公开宏观信号。",
-      "lastCheckedAt": "2026-11-30T08:42:30.606Z"
+      "lastCheckedAt": "2026-12-01T16:15:46.883Z"
     },
     {
       "id": "src-seed-public-events",
@@ -2032,15 +1945,15 @@
       "updateFrequency": "manual-review",
       "status": "review-needed",
       "note": "第一版先保留公开节点种子，后续逐个替换为平台官网、会议官网或体育赛程来源。",
-      "lastCheckedAt": "2026-11-30T08:42:30.606Z"
+      "lastCheckedAt": "2026-12-01T16:15:46.883Z"
     }
   ],
   "updateStatus": {
-    "lastUpdatedAt": "2026-11-30T08:42:30.606Z",
+    "lastUpdatedAt": "2026-12-01T16:15:46.883Z",
     "nextUpdateHint": "GitHub Actions 每天运行一次",
     "counts": {
       "sources": 3,
-      "events": 18,
+      "events": 16,
       "reviewRequired": 0,
       "failures": 0
     },
