@@ -1,6 +1,6 @@
 window.GROWTH_DECISION_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-16T11:47:57.195Z",
+  "generatedAt": "2026-12-17T06:08:18.484Z",
   "targetYear": 2026,
   "targetMonth": 12,
   "dataMode": "public-online-refresh",
@@ -1361,7 +1361,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "澳大利亚",
       "code": "AU",
       "indicator": "人口",
-      "value": 27614411,
+      "value": 27611026,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1397,7 +1397,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "德国",
       "code": "DE",
       "indicator": "人口",
-      "value": 83491249,
+      "value": 83522129,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1409,7 +1409,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "法国",
       "code": "FR",
       "indicator": "人口",
-      "value": 68720337,
+      "value": 68997455,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1421,7 +1421,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "英国",
       "code": "GB",
       "indicator": "人口",
-      "value": 69487000,
+      "value": 69502000,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1469,7 +1469,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "波兰",
       "code": "PL",
       "indicator": "人口",
-      "value": 36435861,
+      "value": 36415130,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1493,7 +1493,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "澳大利亚",
       "code": "AU",
       "indicator": "GDP current US$",
-      "value": 1798518933689.21,
+      "value": 1804898443663.63,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1517,7 +1517,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "加拿大",
       "code": "CA",
       "indicator": "GDP current US$",
-      "value": 2319899772425.92,
+      "value": 2321181506741.59,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1529,7 +1529,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "德国",
       "code": "DE",
       "indicator": "GDP current US$",
-      "value": 5050922925047.05,
+      "value": 5118495916654.89,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1541,7 +1541,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "法国",
       "code": "FR",
       "indicator": "GDP current US$",
-      "value": 3366315927447.33,
+      "value": 3379842729586.78,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1553,7 +1553,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "英国",
       "code": "GB",
       "indicator": "GDP current US$",
-      "value": 4002587541846.01,
+      "value": 4008819486936.78,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1577,7 +1577,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "韩国",
       "code": "KR",
       "indicator": "GDP current US$",
-      "value": 1872374961553.15,
+      "value": 1881747723984.24,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1589,7 +1589,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "墨西哥",
       "code": "MX",
       "indicator": "GDP current US$",
-      "value": 1832641364775.52,
+      "value": 1835039399229.88,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1601,7 +1601,7 @@ window.GROWTH_DECISION_DATA = {
       "country": "波兰",
       "code": "PL",
       "indicator": "GDP current US$",
-      "value": 1035491784197.44,
+      "value": 1041178199053.41,
       "year": "2025",
       "sourceIds": [
         "src-world-bank"
@@ -1615,138 +1615,6 @@ window.GROWTH_DECISION_DATA = {
       "indicator": "GDP current US$",
       "value": 30769700000000,
       "year": "2025",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-AUS",
-      "country": "澳大利亚",
-      "code": "AU",
-      "indicator": "互联网使用率",
-      "value": 96.13140106,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-BRA",
-      "country": "巴西",
-      "code": "BR",
-      "indicator": "互联网使用率",
-      "value": 84.46347227,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-CAN",
-      "country": "加拿大",
-      "code": "CA",
-      "indicator": "互联网使用率",
-      "value": 94.353302,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-DEU",
-      "country": "德国",
-      "code": "DE",
-      "indicator": "互联网使用率",
-      "value": 93.49999579,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-FRA",
-      "country": "法国",
-      "code": "FR",
-      "indicator": "互联网使用率",
-      "value": 88.65381638,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-GBR",
-      "country": "英国",
-      "code": "GB",
-      "indicator": "互联网使用率",
-      "value": 95.4720993,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-JPN",
-      "country": "日本",
-      "code": "JP",
-      "indicator": "互联网使用率",
-      "value": 85.54153081,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-KOR",
-      "country": "韩国",
-      "code": "KR",
-      "indicator": "互联网使用率",
-      "value": 97.89563777,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-MEX",
-      "country": "墨西哥",
-      "code": "MX",
-      "indicator": "互联网使用率",
-      "value": 83.12233799,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-POL",
-      "country": "波兰",
-      "code": "PL",
-      "indicator": "互联网使用率",
-      "value": 88.58496367,
-      "year": "2024",
-      "sourceIds": [
-        "src-world-bank"
-      ],
-      "reviewRequired": false
-    },
-    {
-      "id": "wb-IT.NET.USER.ZS-USA",
-      "country": "美国",
-      "code": "US",
-      "indicator": "互联网使用率",
-      "value": 94.69380188,
-      "year": "2024",
       "sourceIds": [
         "src-world-bank"
       ],
@@ -1919,7 +1787,7 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "weekly",
       "status": "ready",
       "note": "第一版用于公开节假日自动更新；可在后续补充 Google Calendar 公开日历。",
-      "lastCheckedAt": "2026-12-16T11:47:57.195Z"
+      "lastCheckedAt": "2026-12-17T06:08:18.484Z"
     },
     {
       "id": "src-world-bank",
@@ -1930,9 +1798,9 @@ window.GROWTH_DECISION_DATA = {
       "autoUpdate": true,
       "requiresKey": false,
       "updateFrequency": "monthly",
-      "status": "ready",
+      "status": "warning",
       "note": "用于人口、GDP、互联网使用率等公开宏观信号。",
-      "lastCheckedAt": "2026-12-16T11:47:57.195Z"
+      "lastCheckedAt": "2026-12-17T06:08:18.484Z"
     },
     {
       "id": "src-seed-public-events",
@@ -1945,18 +1813,24 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "manual-review",
       "status": "review-needed",
       "note": "第一版先保留公开节点种子，后续逐个替换为平台官网、会议官网或体育赛程来源。",
-      "lastCheckedAt": "2026-12-16T11:47:57.195Z"
+      "lastCheckedAt": "2026-12-17T06:08:18.484Z"
     }
   ],
   "updateStatus": {
-    "lastUpdatedAt": "2026-12-16T11:47:57.195Z",
+    "lastUpdatedAt": "2026-12-17T06:08:18.484Z",
     "nextUpdateHint": "GitHub Actions 每天运行一次",
     "counts": {
       "sources": 3,
       "events": 16,
       "reviewRequired": 0,
-      "failures": 0
+      "failures": 1
     },
-    "failures": []
+    "failures": [
+      {
+        "sourceId": "src-world-bank",
+        "target": "IT.NET.USER.ZS",
+        "message": "This operation was aborted"
+      }
+    ]
   }
 };
