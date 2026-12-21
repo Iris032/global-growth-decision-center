@@ -1,6 +1,6 @@
 window.GROWTH_DECISION_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-20T05:18:46.355Z",
+  "generatedAt": "2026-12-21T05:54:23.675Z",
   "targetYear": 2026,
   "targetMonth": 12,
   "dataMode": "public-online-refresh",
@@ -1919,7 +1919,7 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "weekly",
       "status": "ready",
       "note": "第一版用于公开节假日自动更新；可在后续补充 Google Calendar 公开日历。",
-      "lastCheckedAt": "2026-12-20T05:18:46.355Z"
+      "lastCheckedAt": "2026-12-21T05:54:23.675Z"
     },
     {
       "id": "src-world-bank",
@@ -1930,9 +1930,9 @@ window.GROWTH_DECISION_DATA = {
       "autoUpdate": true,
       "requiresKey": false,
       "updateFrequency": "monthly",
-      "status": "warning",
+      "status": "ready",
       "note": "用于人口、GDP、互联网使用率等公开宏观信号。",
-      "lastCheckedAt": "2026-12-20T05:18:46.355Z"
+      "lastCheckedAt": "2026-12-21T05:54:23.675Z"
     },
     {
       "id": "src-seed-public-events",
@@ -1945,34 +1945,18 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "manual-review",
       "status": "review-needed",
       "note": "第一版先保留公开节点种子，后续逐个替换为平台官网、会议官网或体育赛程来源。",
-      "lastCheckedAt": "2026-12-20T05:18:46.355Z"
+      "lastCheckedAt": "2026-12-21T05:54:23.675Z"
     }
   ],
   "updateStatus": {
-    "lastUpdatedAt": "2026-12-20T05:18:46.355Z",
+    "lastUpdatedAt": "2026-12-21T05:54:23.675Z",
     "nextUpdateHint": "GitHub Actions 每天运行一次",
     "counts": {
       "sources": 3,
       "events": 16,
       "reviewRequired": 0,
-      "failures": 3
+      "failures": 0
     },
-    "failures": [
-      {
-        "sourceId": "src-world-bank",
-        "target": "SP.POP.TOTL",
-        "message": "This operation was aborted"
-      },
-      {
-        "sourceId": "src-world-bank",
-        "target": "NY.GDP.MKTP.CD",
-        "message": "This operation was aborted"
-      },
-      {
-        "sourceId": "src-world-bank",
-        "target": "IT.NET.USER.ZS",
-        "message": "This operation was aborted"
-      }
-    ]
+    "failures": []
   }
 };
