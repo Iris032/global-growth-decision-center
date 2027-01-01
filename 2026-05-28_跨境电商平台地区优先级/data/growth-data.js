@@ -1,8 +1,8 @@
 window.GROWTH_DECISION_DATA = {
   "version": 1,
-  "generatedAt": "2026-12-31T06:51:34.162Z",
-  "targetYear": 2026,
-  "targetMonth": 12,
+  "generatedAt": "2027-01-01T07:15:56.161Z",
+  "targetYear": 2027,
+  "targetMonth": 1,
   "dataMode": "public-online-refresh",
   "configOptions": {
     "audiences": [
@@ -656,20 +656,20 @@ window.GROWTH_DECISION_DATA = {
     }
   ],
   "calendar": {
-    "year": 2026,
-    "month": 12,
-    "label": "December 2026 Calendar",
+    "year": 2027,
+    "month": 1,
+    "label": "January 2027 Calendar",
     "events": [
       {
-        "id": "holiday-pl-2026-12-24-christmas-eve",
-        "date": "2026-12-24",
-        "day": 24,
+        "id": "holiday-mx-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "PL",
-        "region": "波兰",
-        "title": "Wigilia Bożego Narodzenia",
+        "code": "MX",
+        "region": "墨西哥",
+        "title": "Año Nuevo",
         "type": "公开节假日",
-        "description": "波兰公开节假日：Christmas Eve。",
+        "description": "墨西哥公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -704,15 +704,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-pl-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-br-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "PL",
-        "region": "波兰",
-        "title": "Boże Narodzenie",
+        "code": "BR",
+        "region": "巴西",
+        "title": "Confraternização Universal",
         "type": "公开节假日",
-        "description": "波兰公开节假日：Christmas Day。",
+        "description": "巴西公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -747,15 +747,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-us-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-fr-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "US",
-        "region": "美国",
-        "title": "Christmas Day",
+        "code": "FR",
+        "region": "法国",
+        "title": "Jour de l'an",
         "type": "公开节假日",
-        "description": "美国公开节假日：Christmas Day。",
+        "description": "法国公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -790,144 +790,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-gb-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
-        "cls": "festival",
-        "code": "GB",
-        "region": "英国",
-        "title": "Christmas Day",
-        "type": "公开节假日",
-        "description": "英国公开节假日：Christmas Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-ca-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
-        "cls": "festival",
-        "code": "CA",
-        "region": "加拿大",
-        "title": "Christmas Day",
-        "type": "公开节假日",
-        "description": "加拿大公开节假日：Christmas Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-au-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
-        "cls": "festival",
-        "code": "AU",
-        "region": "澳大利亚",
-        "title": "Christmas Day",
-        "type": "公开节假日",
-        "description": "澳大利亚公开节假日：Christmas Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-de-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-de-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
         "code": "DE",
         "region": "德国",
-        "title": "Erster Weihnachtstag",
+        "title": "Neujahr",
         "type": "公开节假日",
-        "description": "德国公开节假日：Christmas Day。",
+        "description": "德国公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -964,15 +835,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-br-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-us-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "BR",
-        "region": "巴西",
-        "title": "Natal",
+        "code": "US",
+        "region": "美国",
+        "title": "New Year's Day",
         "type": "公开节假日",
-        "description": "巴西公开节假日：Christmas Day。",
+        "description": "美国公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1007,15 +878,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-mx-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-gb-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "MX",
-        "region": "墨西哥",
-        "title": "Navidad",
+        "code": "GB",
+        "region": "英国",
+        "title": "New Year's Day",
         "type": "公开节假日",
-        "description": "墨西哥公开节假日：Christmas Day。",
+        "description": "英国公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1050,15 +921,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-fr-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-ca-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "FR",
-        "region": "法国",
-        "title": "Noël",
+        "code": "CA",
+        "region": "加拿大",
+        "title": "New Year's Day",
         "type": "公开节假日",
-        "description": "法国公开节假日：Christmas Day。",
+        "description": "加拿大公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1093,15 +964,101 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-kr-2026-12-25-christmas-day",
-        "date": "2026-12-25",
-        "day": 25,
+        "id": "holiday-au-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
+        "cls": "festival",
+        "code": "AU",
+        "region": "澳大利亚",
+        "title": "New Year's Day",
+        "type": "公开节假日",
+        "description": "澳大利亚公开节假日：New Year's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-pl-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
+        "cls": "festival",
+        "code": "PL",
+        "region": "波兰",
+        "title": "Nowy Rok",
+        "type": "公开节假日",
+        "description": "波兰公开节假日：New Year's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-kr-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
         "code": "KR",
         "region": "韩国",
-        "title": "크리스마스",
+        "title": "새해",
         "type": "公开节假日",
-        "description": "韩国公开节假日：Christmas Day。",
+        "description": "韩国公开节假日：New Year's Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1137,15 +1094,59 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-ca-2026-12-26-st-stephen-s-day",
-        "date": "2026-12-26",
-        "day": 26,
+        "id": "holiday-jp-2027-01-01-new-year-s-day",
+        "date": "2027-01-01",
+        "day": 1,
         "cls": "festival",
-        "code": "CA",
-        "region": "加拿大",
-        "title": "Boxing Day",
+        "code": "JP",
+        "region": "日本",
+        "title": "元日",
         "type": "公开节假日",
-        "description": "加拿大公开节假日：St. Stephen's Day。",
+        "description": "日本公开节假日：New Year's Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "Amazon Japan",
+          "Rakuten"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-gb-2027-01-02-2-january",
+        "date": "2027-01-02",
+        "day": 2,
+        "cls": "festival",
+        "code": "GB",
+        "region": "英国",
+        "title": "2 January",
+        "type": "公开节假日",
+        "description": "英国公开节假日：2 January。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1180,58 +1181,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-pl-2026-12-26-st-stephen-s-day",
-        "date": "2026-12-26",
-        "day": 26,
-        "cls": "festival",
-        "code": "PL",
-        "region": "波兰",
-        "title": "Drugi Dzień Bożego Narodzenia",
-        "type": "公开节假日",
-        "description": "波兰公开节假日：St. Stephen's Day。",
-        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
-        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
-        "recommendedFormats": [
-          "朋友圈内容",
-          "海报",
-          "社媒帖"
-        ],
-        "associatedPlatforms": [
-          "多平台"
-        ],
-        "associatedAudiences": [
-          "全球增长团队",
-          "品牌出海团队"
-        ],
-        "impactCategories": [
-          "礼品",
-          "亲子",
-          "本地化内容"
-        ],
-        "contentGoals": [
-          "holiday-moment",
-          "brand-awareness"
-        ],
-        "channels": [
-          "wechat-moments",
-          "instagram",
-          "facebook"
-        ],
-        "sourceIds": [
-          "src-nager-holidays"
-        ],
-        "reviewRequired": false
-      },
-      {
-        "id": "holiday-de-2026-12-26-st-stephen-s-day",
-        "date": "2026-12-26",
-        "day": 26,
+        "id": "holiday-de-2027-01-06-epiphany",
+        "date": "2027-01-06",
+        "day": 6,
         "cls": "festival",
         "code": "DE",
         "region": "德国",
-        "title": "Zweiter Weihnachtstag",
+        "title": "Heilige Drei Könige",
         "type": "公开节假日",
-        "description": "德国公开节假日：St. Stephen's Day。",
+        "description": "德国公开节假日：Epiphany。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1268,15 +1226,15 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-gb-2026-12-28-st-stephen-s-day",
-        "date": "2026-12-28",
-        "day": 28,
+        "id": "holiday-pl-2027-01-06-epiphany",
+        "date": "2027-01-06",
+        "day": 6,
         "cls": "festival",
-        "code": "GB",
-        "region": "英国",
-        "title": "Boxing Day",
+        "code": "PL",
+        "region": "波兰",
+        "title": "Święto Trzech Króli",
         "type": "公开节假日",
-        "description": "英国公开节假日：St. Stephen's Day。",
+        "description": "波兰公开节假日：Epiphany。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1311,15 +1269,102 @@ window.GROWTH_DECISION_DATA = {
         "reviewRequired": false
       },
       {
-        "id": "holiday-au-2026-12-28-st-stephen-s-day",
-        "date": "2026-12-28",
-        "day": 28,
+        "id": "holiday-jp-2027-01-11-coming-of-age-day",
+        "date": "2027-01-11",
+        "day": 11,
+        "cls": "festival",
+        "code": "JP",
+        "region": "日本",
+        "title": "成人の日",
+        "type": "公开节假日",
+        "description": "日本公开节假日：Coming of Age Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "Amazon Japan",
+          "Rakuten"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-us-2027-01-18-martin-luther-king-jr-day",
+        "date": "2027-01-18",
+        "day": 18,
+        "cls": "festival",
+        "code": "US",
+        "region": "美国",
+        "title": "Martin Luther King, Jr. Day",
+        "type": "公开节假日",
+        "description": "美国公开节假日：Martin Luther King, Jr. Day。",
+        "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
+        "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
+        "recommendedFormats": [
+          "朋友圈内容",
+          "海报",
+          "社媒帖"
+        ],
+        "associatedPlatforms": [
+          "多平台"
+        ],
+        "associatedAudiences": [
+          "全球增长团队",
+          "品牌出海团队"
+        ],
+        "impactCategories": [
+          "礼品",
+          "亲子",
+          "本地化内容"
+        ],
+        "contentGoals": [
+          "holiday-moment",
+          "brand-awareness"
+        ],
+        "channels": [
+          "wechat-moments",
+          "instagram",
+          "facebook"
+        ],
+        "sourceIds": [
+          "src-nager-holidays"
+        ],
+        "reviewRequired": false
+      },
+      {
+        "id": "holiday-au-2027-01-26-australia-day",
+        "date": "2027-01-26",
+        "day": 26,
         "cls": "festival",
         "code": "AU",
         "region": "澳大利亚",
-        "title": "Boxing Day",
+        "title": "Australia Day",
         "type": "公开节假日",
-        "description": "澳大利亚公开节假日：St. Stephen's Day。",
+        "description": "澳大利亚公开节假日：Australia Day。",
         "suggestion": "可用于本地化内容、节日前预热、社媒提醒和区域营销日历。",
         "contentAngle": "本地化内容、节日前预热、区域营销提醒。",
         "recommendedFormats": [
@@ -1757,7 +1802,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-prime-day-readiness",
       "title": "Prime Day 前客服和退货预案清单",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "AMZ",
       "platform": "Amazon",
       "audience": "Amazon 卖家",
@@ -1776,7 +1821,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-sea-short-video",
       "title": "东南亚夏季轻小件短视频卖点脚本",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "SEA",
       "platform": "Shopee / TikTok Shop",
       "audience": "Shopee / TikTok Shop 内容电商卖家",
@@ -1795,7 +1840,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-eu-compliance",
       "title": "德国月末促销前 VAT/EPR 合规提醒",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "DE",
       "platform": "Amazon Germany / OTTO",
       "audience": "品牌出海团队",
@@ -1814,7 +1859,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-jp-localization",
       "title": "日本品质型商品评价管理内容包",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "JP",
       "platform": "Amazon Japan / Rakuten",
       "audience": "品牌出海团队",
@@ -1833,7 +1878,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-br-logistics",
       "title": "巴西 Mercado Livre 本地仓和清关内容",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "BR",
       "platform": "Mercado Livre",
       "audience": "物流 / 海外仓 / 支付服务商",
@@ -1852,7 +1897,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-gcc-premium",
       "title": "中东/GCC 高客单消费品本地化表达",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "GCC",
       "platform": "Amazon.ae / Noon",
       "audience": "品牌货 / 精品 / 高客单卖家",
@@ -1871,7 +1916,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-platform-service",
       "title": "平台服务商多平台运营能力案例",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "GLOBAL",
       "platform": "多平台",
       "audience": "平台服务商 / 代运营",
@@ -1890,7 +1935,7 @@ window.GROWTH_DECISION_DATA = {
     {
       "id": "topic-fashion-summer",
       "title": "全球夏季服装趋势社媒内容矩阵",
-      "month": "2026-12",
+      "month": "2027-01",
       "region": "GLOBAL",
       "platform": "Instagram / TikTok",
       "audience": "服装卖家",
@@ -1919,7 +1964,7 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "weekly",
       "status": "ready",
       "note": "第一版用于公开节假日自动更新；可在后续补充 Google Calendar 公开日历。",
-      "lastCheckedAt": "2026-12-31T06:51:34.162Z"
+      "lastCheckedAt": "2027-01-01T07:15:56.161Z"
     },
     {
       "id": "src-world-bank",
@@ -1932,7 +1977,7 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "monthly",
       "status": "ready",
       "note": "用于人口、GDP、互联网使用率等公开宏观信号。",
-      "lastCheckedAt": "2026-12-31T06:51:34.162Z"
+      "lastCheckedAt": "2027-01-01T07:15:56.161Z"
     },
     {
       "id": "src-seed-public-events",
@@ -1945,15 +1990,15 @@ window.GROWTH_DECISION_DATA = {
       "updateFrequency": "manual-review",
       "status": "review-needed",
       "note": "第一版先保留公开节点种子，后续逐个替换为平台官网、会议官网或体育赛程来源。",
-      "lastCheckedAt": "2026-12-31T06:51:34.162Z"
+      "lastCheckedAt": "2027-01-01T07:15:56.161Z"
     }
   ],
   "updateStatus": {
-    "lastUpdatedAt": "2026-12-31T06:51:34.162Z",
+    "lastUpdatedAt": "2027-01-01T07:15:56.161Z",
     "nextUpdateHint": "GitHub Actions 每天运行一次",
     "counts": {
       "sources": 3,
-      "events": 16,
+      "events": 17,
       "reviewRequired": 0,
       "failures": 0
     },
